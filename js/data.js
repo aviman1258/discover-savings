@@ -7,7 +7,8 @@
 // The oldest row is where the app stops loading, NOT where the account
 // opened -- there is no opening balance.
 window.TRANSACTIONS = [
-  {"date": "2026-11-13", "description": "ACH Withdrawal ROBINHOOD Funds", "amount": "-2000.00", "balance": "81372.39"},
+  {"date": "2026-11-24", "description": "ACH Withdrawal JPMorgan Chase Bank", "amount": "-30000.00", "balance": "50372.39"},
+  {"date": "2026-11-24", "description": "ACH Withdrawal ROBINHOOD Funds", "amount": "-3000.00", "balance": "80372.39"},
   {"date": "2026-11-13", "description": "ACH Withdrawal Sallie Mae WTHDRW SAV", "amount": "-50000.00", "balance": "83372.39"},
   {"date": "2026-11-03", "description": "ACH Withdrawal Rocket Mortgage", "amount": "-2520.87", "balance": "133372.39"},
   {"date": "2026-11-03", "description": "ACH Deposit FUNDS From Robinhood", "amount": "29244.78", "balance": "135893.26"},
